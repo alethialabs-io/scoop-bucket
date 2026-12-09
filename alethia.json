@@ -1,19 +1,19 @@
 {
-    "version": "0.16.1",
+    "version": "0.17.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Windows_x86_64.zip",
+            "url": "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.17.0/alethia_Windows_x86_64.zip",
             "bin": [
                 "alethia.exe"
             ],
-            "hash": "d85549cb874879dc34ac9f191d92250bb81edcbbfe15bc4c867df10f89a42c65"
+            "hash": "2c6db24e07ac5bb2b7d4c534686f304a09d8bd97bd24cf0317167bbbca281817"
         },
         "arm64": {
-            "url": "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.16.1/alethia_Windows_arm64.zip",
+            "url": "https://github.com/alethialabs-io/alethia-cli/releases/download/v0.17.0/alethia_Windows_arm64.zip",
             "bin": [
                 "alethia.exe"
             ],
-            "hash": "d68ea932708b43f7ef2103c568a3eb765bfe896bc22df080e600f6c4ee06defe"
+            "hash": "d845b731cf14e39f43b489c382f273b5349c2b009e7060be5958d935ef13caf7"
         }
     },
     "homepage": "https://alethialabs.io",
